@@ -1,0 +1,27 @@
+Circuit,Site,Service,Provider,LastMile,Entry,Role,Mbps,SLA,RepairHours,MonthlyCost,CreditPct,ContractEnd,NoticeDays,AutoRenew,Owner,LastFailoverTest
+MAD-01,Madrid head office,Internet,Carrier A,Carrier A,North façade,Primary,1000,99.95,4,1450,15,2027-09-30,90,Yes,Network team,
+MAD-02,Madrid head office,Internet,Carrier B,Carrier B,South façade,Backup,1000,99.9,4,1180,15,2027-11-30,90,Yes,Network team,2026-10-14
+MAD-03,Madrid head office,Private WAN (MPLS),Carrier C,Carrier C,South façade,Primary,300,99.9,4,1900,20,2028-01-31,90,Yes,Network team,
+GET-01,Getafe warehouse,Internet,Carrier A,Carrier A,Gate 1 duct,Primary,500,99.9,4,980,20,2027-10-31,90,Yes,Network team,
+GET-02,Getafe warehouse,Private WAN (MPLS),Carrier B,Carrier A,Gate 1 duct,Backup,200,99.9,4,1240,20,2027-08-31,90,Yes,Network team,2026-05-20
+VLC-01,Valencia contact centre,Private WAN (MPLS),Carrier C,Carrier C,Main street,Primary,100,99.9,4,1120,25,2027-12-31,90,Yes,Voice team,
+VLC-02,Valencia contact centre,Internet,Carrier B,Carrier B,Car park,Backup,300,99.5,6,520,10,2027-07-31,60,Yes,Network team,2026-09-23
+BCN-01,Barcelona office,Internet,Carrier A,Carrier A,Main street,Primary,500,99.9,4,760,15,2027-09-30,90,Yes,Network team,
+BCN-02,Barcelona office,Internet,Carrier C,Carrier C,Back street,Backup,300,99.5,6,430,10,2027-10-31,60,Yes,Network team,2026-10-07
+LIS-01,Lisbon office,Internet,Carrier D,Carrier D,Main street,Primary,100,99.5,6,540,10,2027-06-30,90,Yes,Network team,
+LIS-02,Lisbon office,Internet,Carrier A,Carrier A,Courtyard,Backup,100,99.5,6,390,10,2027-05-13,90,Yes,Network team,2026-09-30
+ZAZ-01,Zaragoza warehouse,Internet,Carrier C,Carrier C,Gate 2,Primary,300,99.9,4,690,20,2027-10-31,90,Yes,Network team,
+ZAZ-02,Zaragoza warehouse,4G/5G,Mobile E,Mobile E,Roof,Backup,60,,,65,,2027-08-31,30,Yes,Network team,2026-11-11
+MIL-01,Milan office,Internet,Carrier D,,,Primary,200,99.5,6,610,15,2027-04-05,90,Yes,Network team,
+MIL-02,Milan office,Internet,Carrier B,,Courtyard,Backup,200,99.5,6,420,10,2027-09-30,60,Yes,Network team,2026-10-21
+LYO-01,Lyon office,Internet,Carrier A,Carrier A,Main street,Primary,200,99.5,6,480,10,2027-08-31,60,Yes,Network team,
+BIO-01,Bilbao office,Internet,Carrier C,Carrier C,Main street,Primary,200,99.5,6,410,10,2027-11-30,60,Yes,Network team,
+BIO-02,Bilbao office,4G/5G,Mobile E,Mobile E,Roof,Backup,100,,,65,,2027-08-31,30,Yes,,2026-11-18
+SVQ-01,Seville office,Internet,Carrier B,Carrier B,Main street,Primary,200,99.5,4,440,25,2026-11-30,60,No,Network team,
+SVQ-02,Seville office,4G/5G,Mobile E,Mobile E,Roof,Backup,100,,,65,,2027-08-31,30,Yes,Network team,2026-03-12
+OPO-01,Porto showroom,Internet,Carrier D,Carrier D,Main street,Primary,100,99,8,95,10,2027-10-31,30,Yes,Retail team,
+AGP-01,Málaga showroom,Internet,Carrier A,Carrier A,Main street,Primary,100,99,8,90,10,2027-09-30,30,Yes,Retail team,
+VGO-01,Vigo showroom,Internet,Carrier C,Carrier C,Main street,Primary,100,99,8,90,10,2027-09-30,30,Yes,,
+PMI-01,Palma showroom,Internet,Carrier A,Carrier A,Main street,Primary,100,99,8,90,10,2027-09-30,30,Yes,Retail team,
+BUR-01,Burgos depot,Internet,Carrier B,Carrier B,Gate,Primary,100,99.5,6,380,10,2027-07-31,60,Yes,Network team,
+BUR-02,Burgos depot,Private WAN (MPLS),Carrier C,Carrier C,Gate,Backup,50,99.5,6,470,10,2027-06-30,90,Yes,Network team,

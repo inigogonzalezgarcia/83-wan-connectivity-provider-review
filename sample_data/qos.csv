@@ -1,0 +1,9 @@
+Circuit,Class,ReservedMbps,PeakMbps,DropPct
+MAD-03,Voice,40,28,0
+MAD-03,Business applications,120,88,0.2
+MAD-03,Best effort,140,96,1.6
+GET-02,Voice,10,4,0
+GET-02,Business applications,120,18,0
+VLC-01,Voice,10,16,3.4
+VLC-01,Business applications,40,37,0.4
+VLC-01,Best effort,50,49,4.8
